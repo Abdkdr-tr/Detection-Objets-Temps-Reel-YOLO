@@ -1,6 +1,6 @@
-# Détection et comptage d'objets en temps réel — YOLO + OpenCV
+# Détection et comptage d'objets en temps réel - YOLO + OpenCV
 
-> Projet réalisé pendant mon stage de développeur chez **Scheidt & Bachmann France** (juillet-août 2026), dans le cadre de mon BUT Informatique (IUT de Villetaneuse).
+> Projet réalisé au cours de mon stage de développeur chez **Scheidt & Bachmann France** (juillet-août 2026), dans le cadre de ma deuxième année de BUT en Informatique (IUT de Villetaneuse).
 
 Le programme se connecte à une **caméra IP** par son flux **RTSP** et affiche la vidéo en direct en **encadrant les objets détectés** : personnes, voitures, camions, etc. Il **compte chaque objet une seule fois** et écrit le bilan dans un fichier. Pour une entreprise qui équipe des parkings, cela permet de savoir combien de véhicules passent, et de quel type, sans dépendre uniquement des capteurs des barrières.
 
@@ -59,7 +59,7 @@ Ce dépôt ne contient **aucune donnée de l'entreprise**. L'adresse IP, les ide
 
 ## Technologies
 
-Python · Ultralytics YOLO (détection et suivi ByteTrack) · OpenCV · RTSP
+Python - Ultralytics YOLO (détection et suivi ByteTrack) - OpenCV - RTSP
 
 ---
-*Auteur : Kadir Cassel — BUT Informatique, IUT de Villetaneuse*
+*Auteur : Kadir Cassel - BUT Informatique, IUT de Villetaneuse*
