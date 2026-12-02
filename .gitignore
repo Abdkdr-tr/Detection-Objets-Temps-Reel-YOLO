@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Résultats et enregistrements
+detected.csv
+*.mp4
+*.avi
+
+# Modèles et entraînements
+*.pt
+*.onnx
+runs/
+coco8/
+datasets/
+
+# Outils tiers
+*.exe
+
+# Python
+__pycache__/
+.venv/
