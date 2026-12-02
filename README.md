@@ -1,4 +1,4 @@
-# Détection et comptage d'objets en temps réel - YOLO + OpenCV
+# Détection et comptage d'objets en temps réel (YOLO + OpenCV)
 
 > Projet réalisé au cours de mon stage de développeur chez **Scheidt & Bachmann France** (juillet-août 2026), dans le cadre de ma deuxième année de BUT en Informatique (IUT de Villetaneuse).
 
